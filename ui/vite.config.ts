@@ -32,8 +32,6 @@ export default defineConfig(({ mode }) => ({
   },
   preview: {
     port: 3101,
-    host: "0.0.0.0",
-    allowedHosts: true,
     proxy: apiProxy,
   },
 }));
